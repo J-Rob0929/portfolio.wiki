@@ -1,0 +1,2 @@
+# Joel Robinson's Portfolio
+I've collected the things I have worked on since I started pursuing technical writing as a career and posted them here. There is a good range of content, from documents I left behind when I left ESM Farm Equipment, to projects I worked on during my Technical Writing Certification. Everything posted here was created by me, and not by a third party or AI software. Thank you for your interest in my content! 
